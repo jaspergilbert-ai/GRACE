@@ -1,3 +1,15 @@
+"""
+USAGE INSTRUCTIONS:
+
+1. Open the file in vscode so that this code isn't within a folder.
+2. In the same folder, put in your videos.
+3. Rename them to follow this naming scheme:
+   a. Starts with Video1.mp4
+   b. Increments the number attached to video.
+   c. Repeat step b until all videos have been complete.
+4. Run the program
+"""
+
 import cv2
 import csv
 fileCount = 0
