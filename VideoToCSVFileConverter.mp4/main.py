@@ -5,7 +5,7 @@ USAGE INSTRUCTIONS:
 2. In the same folder, put in your videos.
 3. Rename them to follow this naming scheme:
    a. Starts with Video1.mp4
-   b. Increments the number attached to video.
+   b. Increments the number attached to each video.
    c. Repeat step b until all videos have been complete.
 4. Run the program
 """
